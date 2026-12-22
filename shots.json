@@ -1,0 +1,6 @@
+[
+  { "name": "1-starting-grid.jpg", "query": "?shot=grid" },
+  { "name": "2-item-crates.jpg", "query": "?shot=items" },
+  { "name": "3-lap-two.jpg", "query": "?shot=lap" },
+  { "name": "4-finish-first.jpg", "query": "?shot=finish" }
+]
